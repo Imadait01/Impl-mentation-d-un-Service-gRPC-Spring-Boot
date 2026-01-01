@@ -1,5 +1,4 @@
-# TP 18 – Implémentation d’un Service gRPC avec Spring Boot
-# Par: Rim EL ABBASSI
+# Implémentation d’un Service gRPC avec Spring Boot
 
 
 ## 🎯 Objectif du TP
